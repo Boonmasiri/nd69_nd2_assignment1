@@ -1,5 +1,3 @@
-*Note: the links and images in this document may point to external sources. Please review them before opening.*
-
 # **คู่มือเริ่มต้นพัฒนาเว็บแอปพลิเคชันเชื่อมต่ออุปกรณ์ IoT และ Edge Devices ผ่านเบราว์เซอร์ (KMUTT ND69 — ND02: Week 01–03)**
 
 ---
