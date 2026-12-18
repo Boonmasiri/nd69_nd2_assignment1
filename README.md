@@ -1,4 +1,4 @@
-# **คู่มือเริ่มต้นพัฒนาเว็บแอปพลิเคชันเชื่อมต่ออุปกรณ์ IoT และ Edge Devices ผ่านเบราว์เซอร์ (KMUTT ND69 — ND02: Week 01–03)**
+# **คู่มือเริ่มต้น Web & Mobile Application Developer for IoT and Edge Devices (KMUTT ND69 — ND02: Week 01–03)**
 
 ---
 
